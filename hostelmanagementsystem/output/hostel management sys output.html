@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Management System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Hostel Management System</h1>
+        <nav>
+            <a href="#students">Students</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#booking">Booking</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section id="students">
+            <h2>Students</h2>
+            <ul id="studentList">
+                <!-- Student items will appear here -->
+            </ul>
+            <form id="addStudentForm">
+                <input type="text" id="studentName" placeholder="Student Name" required>
+                <input type="number" id="studentAge" placeholder="Age" min="10" required>
+                <button type="submit">Add Student</button>
+            </form>
+        </section>
+        <section id="rooms">
+            <h2>Rooms</h2>
+            <ul id="roomList">
+                <!-- Room items will appear here -->
+            </ul>
+            <form id="addRoomForm">
+                <input type="text" id="roomNumber" placeholder="Room Number" required>
+                <input type="number" id="roomCapacity" placeholder="Capacity" min="1" required>
+                <button type="submit">Add Room</button>
+            </form>
+        </section>
+        <section id="booking">
+            <h2>Booking</h2>
+            <form id="bookingForm">
+                <select id="selectStudent" required></select>
+                <select id="selectRoom" required></select>
+                <button type="submit">Book Room</button>
+            </form>
+            <ul id="bookingList">
+                <!-- Booking info will appear here -->
+            </ul>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <form id="contactForm">
+                <input type="text" id="contactName" placeholder="Your Name" required>
+                <input type="email" id="contactEmail" placeholder="Your Email" required>
+                <textarea id="contactMessage" placeholder="Your Message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+            <div id="formMessage"></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Hostel Management System</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
